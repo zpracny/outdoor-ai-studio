@@ -1,4 +1,4 @@
-<!-- translation-of: README.md sha256=cd2f5343c1d9a8263cadcfa78caa597543b38da6035a8c8585987d5851b9bdb4 -->
+<!-- translation-of: README.md sha256=3bfa2442216993ae65792ed347fc0ee923c69dcd8221b7090103214b73f3d8a8 -->
 # Outdoor AI Studio
 
 **Ze surových záběrů z výletu filmový cestopis – s pomocí AI agentů.**
@@ -83,6 +83,26 @@ flowchart LR
 
 Podrobnosti: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) a [docs/SKILLS.md](docs/SKILLS.md).
 
+## Jak fungují skilly
+- **Co je skill.** Skill je soubor s instrukcemi v Markdownu (`skills/<název>/SKILL.md`). Instalátor zkopíruje
+  20 skillů do `<pracovní složka>\.claude\skills`, odkud je načítá Claude Code.
+- **Kdo vede.** Film vede skill `outdoor-video-director`. Ostatní volá, když jsou potřeba:
+  - katalog a chronologie;
+  - vizuální analýza kontaktních listů;
+  - příběh, tempo a rozmanitost;
+  - virtuální kamera a poměr stran;
+  - fotky a mapy;
+  - zvuk a barvy;
+  - kontrola kvality.
+- **Co s nimi agent dělá.** Skill agentovi říká, které příkazy `run_studio.py` spustit, na co se dívat a co
+  zaznamenat (například `annotations.json`, `shots.json`). Skill sám žádný kód nespouští. Každé rozhodnutí kontroluje
+  nástroj: validace timeline, review a technické QA. Jestli je film hotový, rozhoduje závěrečná brána `ready`.
+- **Odebrání.** `tools/uninstall.py` odebere jen skilly, které sám nainstaloval a které od instalace nikdo nezměnil.
+- **Codex.** S `--codex` instalátor zkopíruje skilly také do `<pracovní složka>\.agents\skills`. Codex na skutečné
+  záběry nedoporučujeme (viz tabulka stavu).
+
+Přehled všech 20 skillů: [docs/SKILLS.md](docs/SKILLS.md).
+
 ## Instalace (stručně)
 Požadavky: Windows 11, Python 3.10+ (žádné balíčky z pip), FFmpeg + ffprobe s filtrem `v360`, AI agent, který umí
 číst obrázky (Claude Code).
@@ -97,6 +117,21 @@ Claude Code do `<pracovní složka>\.claude\skills` a ochranu předávání méd
 nikdy neposílají, kontaktní archy jen ze schválených složek, každá příloha se audituje). Nepotřebuje práva správce
 a lze ho bezpečně spustit znovu; `python tools/uninstall.py --workspace <pracovní složka>` odebere jen to, co
 přidal. Úplný návod: [INSTALL.md](INSTALL.md).
+
+## První film
+1. Nainstaluj nástroj (výše) a spusť `python run_studio.py doctor`. Musí skončit `RESULT: OK`.
+2. Média jednoho výletu dej do jedné složky. Může jít o 360° MP4 exportované z Insta360 Studia, videa a fotky z
+   telefonu a volitelně hotové mapové animace a hudbu, ke které máš práva. Složka se jen čte.
+3. Otevři novou relaci Claude Code v pracovní složce a ověř, že nabízí skill `outdoor-video-director`.
+4. Napiš minimální prompt níže. Agent:
+   - založí projekt;
+   - prohlédne kontaktní listy a sestaví příběh a kameru;
+   - vyrenderuje a zkontroluje náhled;
+   - vyrenderuje `output\final.mp4`.
+5. Film je hotový, jen když závěrečná brána `ready` řekne READY (nebo READY WITH KNOWN LIMITATIONS). Film si vždy
+   pusť a posuď: agent hudbu neslyší a vkus je na tobě.
+
+Krok za krokem, s výstupy a tím, kde je najdeš: [QUICKSTART.cs.md](QUICKSTART.cs.md).
 
 ## Minimální prompt
 Otevři novou relaci Claude Code v pracovní složce a napiš:
@@ -212,6 +247,14 @@ dokumentace je anglicky. Hlášky CLI jsou ve výchozím stavu anglicky a česky
 - Kontaktní listy jsou obrázky tvého výletu a když si je agent prohlíží, odesílají se poskytovateli AI agenta.
   Ochrana předávání médií to u Claude Code omezuje; Codex stejně omezit nelze. Viz
   [docs/MEDIA_EGRESS.md](docs/MEDIA_EGRESS.md) a [SECURITY.md](SECURITY.md).
+- Ochrana předávání médií pro Claude Code funguje přes hooky a filtry výstupu a má známé mezery:
+  - Nativní Windows nemá pro příkazy shellu sandbox operačního systému, takže odhodlaný agent může data zakódovat
+    do podoby, kterou filtry nepoznají.
+  - Obrázek, který `Read` už doručil, nejde vzít zpět. Selhání po doručení se jen zaznamená jako bezpečnostní
+    incident a audit ho ohlásí.
+  - Spuštění Claude Code s jiným nastavením hooky projektu obejde.
+
+  Podrobnosti: [docs/MEDIA_EGRESS.md](docs/MEDIA_EGRESS.md) → Known gaps.
 
 Úplný seznam: [docs/LIMITATIONS.md](docs/LIMITATIONS.md).
 
