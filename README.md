@@ -82,6 +82,27 @@ flowchart LR
 
 Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/SKILLS.md](docs/SKILLS.md).
 
+## How the skills work
+- **What a skill is.** A skill is a Markdown instruction file (`skills/<name>/SKILL.md`). The installer copies the
+  20 skills into `<working folder>\.claude\skills`, where Claude Code loads them.
+- **Who leads.** The skill `outdoor-video-director` leads the film. It calls the others when they are needed:
+  - catalog and chronology;
+  - visual analysis of the contact sheets;
+  - story, pacing and variety;
+  - virtual camera and aspect ratio;
+  - photos and maps;
+  - audio and colour;
+  - quality control.
+- **What the agent does with them.** A skill tells the agent which `run_studio.py` commands to run, what to look at
+  and what to record (for example `annotations.json`, `shots.json`). A skill runs no code itself. The toolkit checks
+  every decision: timeline validation, review and technical QA. The final gate `ready` decides whether the film is
+  finished.
+- **Removing them.** `tools/uninstall.py` removes only the skills it installed and you did not change.
+- **Codex.** With `--codex` the installer also copies the skills into `<working folder>\.agents\skills`. Codex is
+  not recommended for real footage (see the status table).
+
+Overview of all 20 skills: [docs/SKILLS.md](docs/SKILLS.md).
+
 ## Installation (short)
 Requirements: Windows 11, Python 3.10+ (no pip packages), FFmpeg + ffprobe with the `v360` filter, an AI agent that
 can read images (Claude Code).
@@ -96,6 +117,22 @@ Claude Code into `<working folder>\.claude\skills` and the media egress policy (
 to the AI provider, contact sheets only from approved folders, every attachment audited). It needs no administrator
 rights and can be run again safely; `python tools/uninstall.py --workspace <working folder>` removes only what it
 added. Full guide: [INSTALL.md](INSTALL.md).
+
+## Your first film
+1. Install (above) and run `python run_studio.py doctor`. It must end with `RESULT: OK`.
+2. Put the media of one trip into one folder. This can be 360° MP4 exported from Insta360 Studio, phone videos and
+   photos, and optionally finished map animations and music you hold the rights to. The folder is only read.
+3. Open a new Claude Code session in the working folder and check that it lists the skill
+   `outdoor-video-director`.
+4. Write the minimal prompt below. The agent:
+   - creates the project;
+   - looks at the contact sheets and builds the story and camera;
+   - renders and checks a preview;
+   - renders `output\final.mp4`.
+5. The film is finished only when the final gate `ready` says READY (or READY WITH KNOWN LIMITATIONS). Watch it
+   yourself: the agent does not hear music, and taste is yours.
+
+Step by step, with the outputs and where to find them: [QUICKSTART.md](QUICKSTART.md).
 
 ## Minimal prompt
 Open a new Claude Code session in the working folder and write:
@@ -210,6 +247,14 @@ Czech with `--lang cs`, `OAS_LANG=cs` or `"language": "cs"` in the configuration
 - Contact sheets are images of your trip and are sent to the AI agent's provider when the agent looks at them. The
   media egress policy limits this for Claude Code; Codex cannot be limited the same way. See
   [docs/MEDIA_EGRESS.md](docs/MEDIA_EGRESS.md) and [SECURITY.md](SECURITY.md).
+- The media egress policy for Claude Code works through hooks and output filters and has known gaps:
+  - Native Windows has no OS sandbox for shell commands, so a determined agent could encode data in a form the
+    filters do not recognise.
+  - An image that `Read` has already delivered cannot be recalled. A failure after delivery is only recorded as a
+    security incident and reported by the audit.
+  - Starting Claude Code with other settings bypasses the project hooks.
+
+  Details: [docs/MEDIA_EGRESS.md](docs/MEDIA_EGRESS.md) → Known gaps.
 
 Full list: [docs/LIMITATIONS.md](docs/LIMITATIONS.md).
 
