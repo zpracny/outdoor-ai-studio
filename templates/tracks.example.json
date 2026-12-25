@@ -1,0 +1,14 @@
+{
+  "_note": "Vzor vstupu pro: python run_studio.py tracks <projekt> --add stopy.json (nebo --replace). Klíče t = sekundy ZDROJE; yaw/pitch odečti z track-sheet. kind person = box CELÉ postavy (temeno až kola/chodidla), ne jen hlava. Viz docs/DATA_CONTRACTS.md.",
+  "VID_20250101_100000_00_001": {
+    "tracks": [
+      {"id": "rider", "what": "jezdec v červeném dresu", "role": "subject", "kind": "person",
+       "keys": [{"t": 0.0, "yaw": 110, "pitch": -25, "half_w": 14, "half_h": 30, "conf": "high"},
+                {"t": 6.0, "yaw": 125, "pitch": -24, "half_w": 14, "half_h": 30, "conf": "medium"}],
+       "max_gap_s": 8.0, "confidence": "medium", "source": "track-sheet"},
+      {"id": "sun", "what": "slunce", "role": "avoid", "kind": "sun",
+       "keys": [{"yaw": 0, "pitch": 55, "half_w": 6, "half_h": 6}]}
+    ]
+  },
+  "clips": {"VID_20250101_100000_00_001@2.0": {"track": "rider"}}
+}

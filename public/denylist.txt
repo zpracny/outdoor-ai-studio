@@ -1,0 +1,21 @@
+# Druhá pojistka: tyto cesty nesmí být veřejné NIKDY. Shoda se seznamem povolených = chyba.
+profiles/personal/**
+knowledge/reference_cases/**
+reports/**
+docs/proposals/**
+docs/public-release/**
+docs/history/**
+docs/music_licenses/**
+baseline/**
+backup/**
+.claude/**
+studio_config.json
+*.mp4
+*.mov
+*.insv
+*.jpg
+*.png
+*.zip
+*.ttf
+*.otf
+.env*

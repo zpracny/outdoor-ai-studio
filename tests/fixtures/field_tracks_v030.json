@@ -1,0 +1,453 @@
+{
+ "_about": "Skutečné časové anotace z terénních testů T01 (60 s) a T02 (40 s), odečtené agentem z track-sheet (ekvirektangulární snímky s mřížkou yaw/pitch) 2026-12-23. Klíče v čase ZDROJE. Regresní případy 0.3.0.",
+ "T02": {
+  "VID_20250105_083650_00_541": {
+   "tracks": [
+    {
+     "id": "hiker",
+     "what": "turista zezadu, batoh – kameraman jde těsně za ním",
+     "role": "subject",
+     "kind": "person",
+     "keys": [
+      {
+       "t": 12.5,
+       "yaw": -60,
+       "pitch": -10.5,
+       "half_w": 15,
+       "half_h": 33.5
+      },
+      {
+       "t": 13.5,
+       "yaw": -63,
+       "pitch": -14,
+       "half_w": 13,
+       "half_h": 36
+      },
+      {
+       "t": 14.5,
+       "yaw": -61.5,
+       "pitch": -12,
+       "half_w": 14.5,
+       "half_h": 36
+      },
+      {
+       "t": 15.5,
+       "yaw": -60.5,
+       "pitch": -16,
+       "half_w": 16.5,
+       "half_h": 34
+      }
+     ],
+     "confidence": "high",
+     "source": "track-sheet"
+    }
+   ]
+  },
+  "VID_20250105_110253_00_550": {
+   "tracks": [
+    {
+     "id": "group",
+     "what": "skupina tří turistů (vpředu turista se šátkem, dva za ním, jeden vzdálený)",
+     "role": "subject",
+     "kind": "group",
+     "keys": [
+      {
+       "t": 4,
+       "yaw": -155.5,
+       "pitch": -24,
+       "half_w": 17.5,
+       "half_h": 30
+      },
+      {
+       "t": 5,
+       "yaw": -143,
+       "pitch": -22,
+       "half_w": 17,
+       "half_h": 28
+      },
+      {
+       "t": 6,
+       "yaw": -140,
+       "pitch": -25.5,
+       "half_w": 20,
+       "half_h": 28.5
+      },
+      {
+       "t": 7,
+       "yaw": -139,
+       "pitch": -26.5,
+       "half_w": 20,
+       "half_h": 29.5
+      }
+     ],
+     "confidence": "high",
+     "source": "track-sheet"
+    },
+    {
+     "id": "lead",
+     "what": "první turista (šátek)",
+     "role": "subject",
+     "kind": "person",
+     "keys": [
+      {
+       "t": 4,
+       "yaw": -149,
+       "pitch": -26,
+       "half_w": 11,
+       "half_h": 28
+      },
+      {
+       "t": 5,
+       "yaw": -139.5,
+       "pitch": -23,
+       "half_w": 13.5,
+       "half_h": 27
+      },
+      {
+       "t": 6,
+       "yaw": -134.5,
+       "pitch": -25.5,
+       "half_w": 14.5,
+       "half_h": 28.5
+      },
+      {
+       "t": 7,
+       "yaw": -134,
+       "pitch": -26.5,
+       "half_w": 15,
+       "half_h": 29.5
+      }
+     ],
+     "confidence": "high",
+     "source": "track-sheet"
+    }
+   ]
+  },
+  "VID_20250105_110623_00_553": {
+   "tracks": [
+    {
+     "id": "hiker",
+     "what": "turista zepředu (šátek), sněhové pole a pleso vpravo",
+     "role": "subject",
+     "kind": "person",
+     "keys": [
+      {
+       "t": 5,
+       "yaw": -150.5,
+       "pitch": -24.5,
+       "half_w": 12.5,
+       "half_h": 28.5
+      },
+      {
+       "t": 6,
+       "yaw": -147.5,
+       "pitch": -29,
+       "half_w": 12.5,
+       "half_h": 29
+      },
+      {
+       "t": 7,
+       "yaw": -140.5,
+       "pitch": -26.5,
+       "half_w": 12.5,
+       "half_h": 31.5
+      },
+      {
+       "t": 8,
+       "yaw": -149.5,
+       "pitch": -22.5,
+       "half_w": 11.5,
+       "half_h": 29.5
+      }
+     ],
+     "confidence": "high",
+     "source": "track-sheet"
+    }
+   ]
+  },
+  "VID_20250105_121501_00_561": {
+   "tracks": [
+    {
+     "id": "snowfield",
+     "what": "sněhové pole bez stop a linií; motivem je údolí vpravo",
+     "role": "foreground",
+     "surface": "snow",
+     "value": "neutral",
+     "keys": [
+      {
+       "boxes": [
+        {
+         "yaw": -12.5,
+         "pitch": -29,
+         "half_w": 27.5,
+         "half_h": 41
+        },
+        {
+         "yaw": 25,
+         "pitch": -33.5,
+         "half_w": 10,
+         "half_h": 36.5
+        },
+        {
+         "yaw": 45,
+         "pitch": -39,
+         "half_w": 10,
+         "half_h": 31
+        },
+        {
+         "yaw": 67.5,
+         "pitch": -45,
+         "half_w": 12.5,
+         "half_h": 25
+        },
+        {
+         "yaw": 110,
+         "pitch": -55,
+         "half_w": 30,
+         "half_h": 15
+        }
+       ]
+      }
+     ],
+     "confidence": "medium",
+     "source": "track-sheet"
+    }
+   ]
+  },
+  "VID_20250105_122808_00_564": {
+   "tracks": [
+    {
+     "id": "hiker",
+     "what": "turista zezadu těsně před kamerou, velký batoh",
+     "role": "subject",
+     "kind": "person",
+     "keys": [
+      {
+       "t": 16.5,
+       "yaw": 45,
+       "pitch": -12,
+       "half_w": 15,
+       "half_h": 42
+      },
+      {
+       "t": 18.0,
+       "yaw": 31,
+       "pitch": -4,
+       "half_w": 14,
+       "half_h": 40
+      },
+      {
+       "t": 19.5,
+       "yaw": 37,
+       "pitch": -5.5,
+       "half_w": 14,
+       "half_h": 44.5
+      },
+      {
+       "t": 21.0,
+       "yaw": 42,
+       "pitch": -6.5,
+       "half_w": 14,
+       "half_h": 41.5
+      }
+     ],
+     "confidence": "high",
+     "source": "track-sheet"
+    }
+   ]
+  }
+ },
+ "T01": {
+  "VID_20250131_094746_00_864": {
+   "tracks": [
+    {
+     "id": "rider",
+     "what": "jezdec – trup a hlava (paže zvlášť) – kamera na řídítkách bez zamčeného směru",
+     "role": "subject",
+     "kind": "person",
+     "is_subject_body": true,
+     "keys": [
+      {
+       "t": 7.5,
+       "yaw": -152,
+       "pitch": 29,
+       "half_w": 20,
+       "half_h": 39
+      },
+      {
+       "t": 9.0,
+       "yaw": -158,
+       "pitch": 29,
+       "half_w": 20,
+       "half_h": 39
+      },
+      {
+       "t": 10.5,
+       "yaw": -142,
+       "pitch": 29,
+       "half_w": 20,
+       "half_h": 39
+      },
+      {
+       "t": 12.0,
+       "yaw": -130,
+       "pitch": 29,
+       "half_w": 22,
+       "half_h": 39
+      },
+      {
+       "t": 13.5,
+       "yaw": -112,
+       "pitch": 29,
+       "half_w": 22,
+       "half_h": 39
+      },
+      {
+       "t": 15.0,
+       "yaw": -100,
+       "pitch": 27,
+       "half_w": 22,
+       "half_h": 37
+      }
+     ],
+     "confidence": "high",
+     "source": "track-sheet"
+    },
+    {
+     "id": "right_arm",
+     "what": "pravá paže a konec řídítek přes šev ±180°",
+     "role": "occluder",
+     "is_subject_body": true,
+     "keys": [
+      {
+       "t": 7.5,
+       "yaw": 145,
+       "pitch": -10,
+       "half_w": 37,
+       "half_h": 45
+      },
+      {
+       "t": 12.0,
+       "yaw": 155,
+       "pitch": -10,
+       "half_w": 28,
+       "half_h": 45
+      },
+      {
+       "t": 15.0,
+       "yaw": 165,
+       "pitch": -10,
+       "half_w": 16,
+       "half_h": 45
+      }
+     ],
+     "confidence": "medium",
+     "source": "track-sheet"
+    },
+    {
+     "id": "left_arm",
+     "what": "levé předloktí a ruka v rukavici na řídítkách",
+     "role": "occluder",
+     "is_subject_body": true,
+     "keys": [
+      {
+       "t": 7.5,
+       "yaw": -102,
+       "pitch": 9,
+       "half_w": 22,
+       "half_h": 21
+      },
+      {
+       "t": 12.0,
+       "yaw": -82,
+       "pitch": 10,
+       "half_w": 27,
+       "half_h": 16
+      },
+      {
+       "t": 15.0,
+       "yaw": -57,
+       "pitch": 10,
+       "half_w": 28,
+       "half_h": 15
+      }
+     ],
+     "confidence": "medium",
+     "source": "track-sheet"
+    },
+    {
+     "id": "bar_bag",
+     "what": "brašna na řídítkách a levá ruka",
+     "role": "occluder",
+     "keys": [
+      {
+       "t": 7.5,
+       "yaw": -120,
+       "pitch": -35,
+       "half_w": 45,
+       "half_h": 30
+      },
+      {
+       "t": 15.0,
+       "yaw": -105,
+       "pitch": -30,
+       "half_w": 75,
+       "half_h": 32
+      }
+     ],
+     "confidence": "medium",
+     "source": "track-sheet"
+    }
+   ]
+  },
+  "VID_20250131_091141_00_862": {
+   "tracks": [
+    {
+     "id": "gravel_road",
+     "what": "světlá šotolinová cesta před kolem",
+     "role": "foreground",
+     "surface": "gravel_road",
+     "value": "neutral",
+     "keys": [
+      {
+       "yaw": 0,
+       "pitch": -31.5,
+       "half_w": 55,
+       "half_h": 28.5
+      }
+     ],
+     "confidence": "medium",
+     "source": "track-sheet"
+    }
+   ]
+  },
+  "VID_20250131_122706_00_868": {
+   "tracks": [
+    {
+     "id": "asphalt",
+     "what": "asfalt silnice v popředí výhledu",
+     "role": "foreground",
+     "surface": "asphalt",
+     "value": "neutral",
+     "keys": [
+      {
+       "yaw": -40,
+       "pitch": -33,
+       "half_w": 70,
+       "half_h": 27
+      }
+     ],
+     "confidence": "medium",
+     "source": "track-sheet"
+    }
+   ]
+  }
+ },
+ "clips": {
+  "T02": {
+   "VID_20250105_110253_00_550@4.0": {
+    "track": "group"
+   }
+  }
+ }
+}

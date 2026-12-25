@@ -1,0 +1,365 @@
+{
+  "_source": "výňatky ze skutečných anotací T01–T04 (2026-12-23) – starší platné tvary, které musí 0.3.2 přijmout",
+  "rated_by": "agent",
+  "trip": {
+    "route": {
+      "name": "vysokohorský přechod: údolí – chata – chata – vrcholy",
+      "distance_km": 30.5,
+      "ascent_m": 2448,
+      "duration_h": 9.45,
+      "source": "TrailMetrics mapa (statistiky na konci 3D průletu)"
+    }
+  },
+  "leitmotifs": [
+    "summit_cross",
+    "clouds_valley"
+  ],
+  "media": {
+    "T02:VID_20250105_083650_00_541": {
+      "cues": [
+        "hiking_poles",
+        "backpack",
+        "trail_on_foot"
+      ],
+      "environment": [
+        "meadow",
+        "river",
+        "mountains",
+        "snow"
+      ],
+      "available_views": [
+        "person_front",
+        "person_rear",
+        "landscape",
+        "route"
+      ],
+      "subjects": [],
+      "occluders": [],
+      "notes": "turista: šátek, triko, batoh, hůlky; kameru drží na tyči (tyč neviditelná); poloha se v klipu mění (kamera na tyči v ruce) -> subjekt zapsán u záběru (clips.*.subject); skupina 3–5 spolubojovníků (šedé/modré bundy) – součást výletu",
+      "tracks": [
+        {
+          "id": "hiker",
+          "what": "turista zezadu, batoh – kameraman jde těsně za ním",
+          "role": "subject",
+          "kind": "person",
+          "keys": [
+            {
+              "t": 12.5,
+              "yaw": -60,
+              "pitch": -10.5,
+              "half_w": 15,
+              "half_h": 33.5
+            },
+            {
+              "t": 13.5,
+              "yaw": -63,
+              "pitch": -14,
+              "half_w": 13,
+              "half_h": 36
+            },
+            {
+              "t": 14.5,
+              "yaw": -61.5,
+              "pitch": -12,
+              "half_w": 14.5,
+              "half_h": 36
+            },
+            {
+              "t": 15.5,
+              "yaw": -60.5,
+              "pitch": -16,
+              "half_w": 16.5,
+              "half_h": 34
+            }
+          ],
+          "confidence": "high",
+          "source": "track-sheet"
+        }
+      ]
+    },
+    "T04:20250112_110153_774": {
+      "cues": [
+        "hiking_poles",
+        "backpack",
+        "trail_on_foot"
+      ],
+      "environment": [
+        "mountains",
+        "meadow",
+        "valley"
+      ],
+      "motion": "static",
+      "reference_yaw": 0,
+      "occluders": [
+        {
+          "what": "tyč selfie + ruka uživatele (dole)",
+          "yaw": [
+            -180,
+            180
+          ],
+          "pitch": [
+            -90,
+            -55
+          ]
+        }
+      ],
+      "available_views": [
+        "landscape"
+      ],
+      "avoid": [
+        {
+          "what": "ruce / zvedání kamery",
+          "t": [
+            52,
+            72
+          ]
+        }
+      ],
+      "notes": "kamera položená 0–50 s; zelené údolí yaw 0–60; uživatel prochází yaw 60–180 v 4–36 s"
+    },
+    "T04:20250112_090613_767": {
+      "cues": [
+        "hiking_poles",
+        "backpack",
+        "trail_on_foot"
+      ],
+      "environment": [
+        "mountains",
+        "meadow",
+        "fog"
+      ],
+      "motion": "static",
+      "reference_yaw": 0,
+      "occluders": [
+        {
+          "what": "tyč selfie + ruka uživatele (dole)",
+          "yaw": [
+            -180,
+            180
+          ],
+          "pitch": [
+            -90,
+            -55
+          ]
+        }
+      ],
+      "available_views": [
+        "landscape",
+        "person_side",
+        "group"
+      ],
+      "notes": "kamera stojí; mraky v údolí yaw 0–120; uživatel (bunda, kšiltovka) prochází z yaw −120/180 do yaw 60 v 16–24 s; skupina na stezce yaw 120"
+    },
+    "T01:VID_20250131_091141_00_862": {
+      "cues": [
+        "bicycle",
+        "handlebar",
+        "bike_bags",
+        "helmet_bike"
+      ],
+      "environment": [
+        "forest",
+        "gravel",
+        "village",
+        "mountains"
+      ],
+      "available_views": [
+        "person_front",
+        "landscape",
+        "route",
+        "detail"
+      ],
+      "occluders": [
+        {
+          "what": "jezdec (tělo) – poloha se v klipu mění, kamera nemá zamčený směr",
+          "yaw": [
+            120,
+            -150
+          ],
+          "pitch": [
+            -90,
+            60
+          ],
+          "is_subject_body": true
+        },
+        {
+          "what": "brašna na řídítkách + řídítka (dole)",
+          "yaw": [
+            -180,
+            180
+          ],
+          "pitch": [
+            -90,
+            -35
+          ]
+        }
+      ],
+      "subjects": [
+        {
+          "name": "jezdec",
+          "yaw": 165,
+          "pitch": 35,
+          "kind": "person"
+        }
+      ],
+      "tracks": [
+        {
+          "id": "gravel_road",
+          "what": "světlá šotolinová cesta před kolem",
+          "role": "foreground",
+          "surface": "gravel_road",
+          "value": "neutral",
+          "keys": [
+            {
+              "yaw": 0,
+              "pitch": -31.5,
+              "half_w": 55,
+              "half_h": 28.5
+            }
+          ],
+          "confidence": "medium",
+          "source": "track-sheet"
+        }
+      ]
+    },
+    "legacy:static_travel": {
+      "travel_yaw": "static",
+      "activity": {
+        "hiking": 0.6,
+        "cycling": 0.4
+      }
+    }
+  },
+  "clips": {
+    "T02:VID_20250105_122808_00_564@23.0": {
+      "motifs": [
+        "hiker_climbing_to_peak"
+      ],
+      "aesthetic": 4,
+      "story": 4.5,
+      "composition": 4,
+      "environment_interest": 4,
+      "technical": 4,
+      "subject": "turista zezadu, šátek nad batohem, štít v cíli",
+      "track": "hiker_climb",
+      "distractors": [
+        {
+          "type": "people",
+          "area": 0.08,
+          "role": "distractor",
+          "covers_subject": false,
+          "note": "stín kameramana v popředí"
+        }
+      ],
+      "rated_by": "agent 2026-12-23, 9:16 výřezy y36/40 p12 f76 v t 23,2 / 25 / 27,3 s"
+    },
+    "T04:20250112_100333_773@118.0": {
+      "motifs": [
+        "clouds_valley",
+        "fog_tear"
+      ],
+      "aesthetic": 4.5,
+      "story": 4,
+      "environment_interest": 4.5,
+      "composition": 4,
+      "technical": 4.0,
+      "distractors": [],
+      "look": {
+        "dir": "side",
+        "fg": "grass",
+        "main": [
+          "valley",
+          "sky"
+        ],
+        "depth": "far"
+      },
+      "views_considered": [
+        {
+          "yaw": 0,
+          "pitch": 0,
+          "note": "travnatý svah, nic"
+        },
+        {
+          "yaw": 120,
+          "pitch": 0,
+          "note": "skalní hřeben, bez výhledu"
+        },
+        {
+          "yaw": -60,
+          "pitch": 0,
+          "note": "mlha"
+        }
+      ]
+    },
+    "T04:20250112_090613_767@14.0": {
+      "motifs": [
+        "clouds_valley",
+        "hiker_enters"
+      ],
+      "aesthetic": 4.5,
+      "story": 4,
+      "environment_interest": 4.5,
+      "composition": 4,
+      "technical": 4.0,
+      "distractors": [],
+      "look": {
+        "dir": "side",
+        "fg": "grass",
+        "main": [
+          "valley",
+          "peaks"
+        ],
+        "depth": "far"
+      },
+      "note": "uživatel vstoupí zprava (yaw 60) v 16–20 s",
+      "views_considered": [
+        {
+          "yaw": 120,
+          "pitch": 0,
+          "note": "skupina na stezce – použito jinde (770)"
+        },
+        {
+          "yaw": -120,
+          "pitch": 0,
+          "note": "travnatý svah"
+        }
+      ]
+    },
+    "T01:VID_20250201_065554_00_870@9.0": {
+      "motifs": [
+        "church_village"
+      ],
+      "aesthetic": 4.5,
+      "story": 4,
+      "environment_interest": 4.5,
+      "composition": 4.5,
+      "technical": 4,
+      "distractors": [
+        {
+          "type": "route_surface",
+          "area": 0.2,
+          "role": "leading_line"
+        }
+      ]
+    },
+    "legacy:list_look": {
+      "look": {
+        "dir": "side",
+        "fg": [
+          "grass",
+          "rock"
+        ],
+        "main": "unknown",
+        "depth": "far",
+        "uncertain": [
+          "fg"
+        ]
+      },
+      "looks": {
+        "9:16": {
+          "dir": "side"
+        }
+      }
+    }
+  }
+}

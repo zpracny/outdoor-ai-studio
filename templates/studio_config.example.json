@@ -1,0 +1,12 @@
+{
+  "_about": "Outdoor AI Studio – environment configuration (docs/CONFIGURATION.md). Copy as studio_config.json into the tool folder or into %APPDATA%\\OutdoorAIStudio\\. null = automatic. Relative paths are relative to the folder of this file.",
+  "projects_dir": "C:/Users/<user>/OutdoorAIStudio/projects",
+  "font_file": null,
+  "ffmpeg": null,
+  "ffprobe": null,
+  "hwaccel": null,
+  "_language": "language of the CLI messages: \"en\" (default) or \"cs\"; independent of the language the agent speaks (user profile)",
+  "language": null,
+  "_sources_dirs": "internal regression tools only: list of folders with the source media of the reference projects",
+  "sources_dirs": null
+}

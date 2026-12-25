@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Diagnostika konkrétního počítače (doctor.ps1) a dočasné výstupy
+reports/hardware.json
+reports/*dryrun*
+_tmp_*/
+*.tmp
+*.log
+
+# Zálohy a historické baseline (stabilní stav = Git tag)
+baseline/
+backup/
+*.bak*
+*.zip
+*.sha256
+/MANIFEST.json
+
+# Pracovní projekty, média, rendery, hudba, cache
+Projekty/
+output/
+render/
+cache/
+*.mp4
+*.mov
+*.m4v
+*.insv
+*.insp
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.ogg
+*.flac
+
+# Tajné údaje a soukromé konfigurace agentů
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+.claude/
+.agents/
+.codex/
+
+# Lokální konfigurace prostředí (P2) a záložní kopie písma
+studio_config.json
+.cache/
+
+# Písma se nikdy nedistribuují (systémová písma jsou licencovaná výrobcem OS)
+*.ttf
+*.otf
+*.ttc
+*.woff
+*.woff2

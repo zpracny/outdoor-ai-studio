@@ -1,0 +1,69 @@
+{
+  "_about": "Outdoor AI Studio user profile - PUBLIC TEMPLATE. Copy it with `python run_studio.py profile init <folder>`, edit, and point OAS_PROFILE_DIR or studio_config.json -> profile_dir at the folder. Format: profiles/README.md. Delete what you do not need; every key except schema is optional.",
+  "schema": "outdoor-ai-studio/profile@1",
+  "name": "example",
+  "language": "en",
+  "preferences": {
+    "pacing": {
+      "value": "balanced",
+      "notes": [
+        "Calm landscapes may stay longer; action may be cut faster."
+      ]
+    },
+    "music": {
+      "prefer": [
+        "calm acoustic music for hiking films"
+      ],
+      "avoid": [
+        "tracks that start with a harsh synthetic intro"
+      ],
+      "notes": [
+        "Music must still have a verified licence (CC0 / CC BY); taste never overrides licensing."
+      ]
+    },
+    "composition": {
+      "prefer": [
+        "wide shots of people with the whole head in frame"
+      ],
+      "notes": [
+        "Alternate the people in shot when several companions appear."
+      ]
+    },
+    "people_landscape": {
+      "value": "balanced",
+      "notes": [
+        "Views with a person in the landscape are welcome."
+      ]
+    },
+    "photos": {
+      "value": "few",
+      "notes": [
+        "Only strong photos, never pulsing zooms."
+      ]
+    },
+    "maps": {
+      "value": "minimal",
+      "notes": [
+        "Show the whole route and the final statistics, but the film is not about the map."
+      ]
+    },
+    "camera": {
+      "notes": [
+        "Faster turns are acceptable when motivated (the profile limits stay recommendations)."
+      ]
+    },
+    "output": {
+      "notes": [
+        "Preferred aspect ratio when not specified: 16:9."
+      ]
+    },
+    "other": {
+      "avoid": [
+        "fog without any view"
+      ],
+      "notes": [
+        "Replace weak shots instead of stretching them."
+      ]
+    }
+  }
+}

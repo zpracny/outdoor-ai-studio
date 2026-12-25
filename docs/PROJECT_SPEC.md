@@ -1,0 +1,6 @@
+# Product specification
+Goal: create an authentic film from a trip in which the rider is a guide, not the main object of every shot. Inputs: stabilized stitched equirectangular 360° MP4 from Insta360 Studio, ordinary phone MP4/MOV, JPG/PNG and, depending on the available decoder, HEIC and 360° photographs. Report an unrecognized format, do not silently skip it. Detect the projection from metadata and visual check; a 2:1 ratio is only a cue. INSV is not required.
+
+The user specifies the source path, target length in seconds/minutes and the aspect ratio. Optionally style, music, order, FPS, output path. Default 30 fps, H.264/AAC, SDR Rec.709, 16:9 1920×1080; 9:16 1080×1920; 1:1 1080×1080. A smaller preview in the same ratio. Do not stretch the image. Reframe separately for each ratio. For ordinary video use a safe crop or neutral borders, do not cut off essential content.
+
+Target length ±1 s if the material is sufficient; otherwise propose a shorter film, do not repeat material just to fill time. Chronology based on verified times, EXIF and content; mark an uncertain order. Do not assume GPS. Photographs 3–5 s, gentle movement or a static image, without generative edits. Outputs: MP4, timeline.json, media catalog, analysis report, QA, music licenses and commands for reproduction. Optionally OTIO; 360° transformations may require custom metadata.

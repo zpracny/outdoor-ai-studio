@@ -1,0 +1,1699 @@
+{
+ "_doc": "0.3.1 – vizuální formule (look) skutečných finálních výřezů T01–T03, zapsané agentem po prohlédnutí 3 snímků na záběr (20/50/80 %) z finálních renderů 2026-12-23. Osoby, fotky a mapy bez formule (odvozeno z třídy). Ruční hodnocení, ne měření – nejistý směr = unknown.",
+ "films": {
+  "T01_16x9": {
+   "project": "T01-60s",
+   "timeline": "timeline_v3.json",
+   "aspect": "16:9",
+   "film_s": 60.967,
+   "clips": [
+    {
+     "id": "o01",
+     "kind": "360",
+     "media_id": "VID_20250201_065554_00_870",
+     "view_class": "architecture",
+     "timeline_start_s": 0.0,
+     "duration_s": 3.8,
+     "ann_key": "VID_20250201_065554_00_870@9.0",
+     "motifs": [
+      "church_village"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": 0,
+       "pitch": 3,
+       "roll": 0,
+       "hfov": 96
+      },
+      {
+       "t_s": 3.76,
+       "yaw": 3,
+       "pitch": 4,
+       "roll": 0,
+       "hfov": 90,
+       "ease": "smoother"
+      }
+     ],
+     "look": {
+      "dir": "forward",
+      "fg": [
+       "road",
+       "grass"
+      ],
+      "main": [
+       "structure",
+       "village"
+      ],
+      "depth": "mid"
+     }
+    },
+    {
+     "id": "s02",
+     "kind": "360",
+     "media_id": "VID_20250131_091141_00_862",
+     "view_class": "person_front",
+     "timeline_start_s": 3.8,
+     "duration_s": 2.4,
+     "ann_key": "VID_20250131_091141_00_862@1.0",
+     "motifs": [],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": 165,
+       "pitch": 35,
+       "roll": 0,
+       "hfov": 118
+      }
+     ]
+    },
+    {
+     "id": "s03",
+     "kind": "360",
+     "media_id": "VID_20250131_091141_00_862",
+     "view_class": "route",
+     "timeline_start_s": 6.2,
+     "duration_s": 2.8333,
+     "ann_key": "VID_20250131_091141_00_862@44.0",
+     "motifs": [
+      "white_rock_cut"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": 0,
+       "pitch": 0,
+       "roll": 0,
+       "hfov": 95
+      }
+     ],
+     "look": {
+      "dir": "forward",
+      "fg": [
+       "gravel"
+      ],
+      "main": [
+       "rock",
+       "forest"
+      ],
+      "depth": "near"
+     }
+    },
+    {
+     "id": "s04",
+     "kind": "360",
+     "media_id": "VID_20250131_091141_00_862",
+     "view_class": "landscape",
+     "timeline_start_s": 9.033333,
+     "duration_s": 3.3333,
+     "ann_key": "VID_20250131_091141_00_862@92.5",
+     "motifs": [
+      "chalet"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -62,
+       "pitch": 3,
+       "roll": 0,
+       "hfov": 95
+      },
+      {
+       "t_s": 3.28,
+       "yaw": -56,
+       "pitch": 4,
+       "roll": 0,
+       "hfov": 92,
+       "ease": "smoother"
+      }
+     ],
+     "look": {
+      "dir": "side",
+      "fg": [
+       "gravel",
+       "grass"
+      ],
+      "main": [
+       "village"
+      ],
+      "depth": "mid"
+     }
+    },
+    {
+     "id": "s05",
+     "kind": "360",
+     "media_id": "VID_20250131_091432_00_863",
+     "view_class": "landscape",
+     "timeline_start_s": 12.366667,
+     "duration_s": 3.8333,
+     "ann_key": "VID_20250131_091432_00_863@2.0",
+     "motifs": [],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -45,
+       "pitch": 3,
+       "roll": 0,
+       "hfov": 95
+      }
+     ],
+     "look": {
+      "dir": "side",
+      "fg": [
+       "grass",
+       "gravel"
+      ],
+      "main": [
+       "valley",
+       "peaks"
+      ],
+      "depth": "far"
+     }
+    },
+    {
+     "id": "s06",
+     "kind": "360",
+     "media_id": "VID_20250131_094746_00_864",
+     "view_class": "person_front",
+     "timeline_start_s": 16.2,
+     "duration_s": 7.6,
+     "ann_key": "VID_20250131_094746_00_864@7.5",
+     "motifs": [
+      "valley_view"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -125.0,
+       "pitch": 39.0,
+       "roll": 0.0,
+       "hfov": 120.0
+      },
+      {
+       "t_s": 0.6,
+       "yaw": -125.0,
+       "pitch": 39.0,
+       "roll": 0.0,
+       "hfov": 120.0
+      },
+      {
+       "t_s": 6.0,
+       "yaw": 20.0,
+       "pitch": 2.0,
+       "roll": 0.0,
+       "hfov": 100.0,
+       "ease": "smoother"
+      }
+     ]
+    },
+    {
+     "id": "p07",
+     "kind": "photo",
+     "media_id": "20250131_112303",
+     "view_class": "photo",
+     "timeline_start_s": 23.8,
+     "duration_s": 3.3333,
+     "ann_key": "20250131_112303@photo",
+     "motifs": [
+      "church_snowy"
+     ]
+    },
+    {
+     "id": "s08",
+     "kind": "360",
+     "media_id": "VID_20250131_111407_00_867",
+     "view_class": "landscape",
+     "timeline_start_s": 27.133333,
+     "duration_s": 3.8333,
+     "ann_key": "VID_20250131_111407_00_867@8.0",
+     "motifs": [
+      "snowy_range"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -55,
+       "pitch": 3,
+       "roll": 0,
+       "hfov": 95
+      }
+     ],
+     "look": {
+      "dir": "forward",
+      "fg": [
+       "road",
+       "guardrail"
+      ],
+      "main": [
+       "peaks",
+       "forest"
+      ],
+      "depth": "far"
+     }
+    },
+    {
+     "id": "s09",
+     "kind": "360",
+     "media_id": "VID_20250131_122706_00_868",
+     "view_class": "person_front",
+     "timeline_start_s": 30.966667,
+     "duration_s": 2.3667,
+     "ann_key": "VID_20250131_122706_00_868@8.0",
+     "motifs": [],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": 168,
+       "pitch": 48,
+       "roll": 0,
+       "hfov": 120
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "kind": "360",
+     "media_id": "VID_20250131_122706_00_868",
+     "view_class": "landscape",
+     "timeline_start_s": 33.333333,
+     "duration_s": 4.7667,
+     "ann_key": "VID_20250131_122706_00_868@11.0",
+     "motifs": [
+      "snowy_range"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -52,
+       "pitch": 5,
+       "roll": 0,
+       "hfov": 96
+      },
+      {
+       "t_s": 4.71,
+       "yaw": -47,
+       "pitch": 6,
+       "roll": 0,
+       "hfov": 90,
+       "ease": "smoother"
+      }
+     ],
+     "look": {
+      "dir": "side",
+      "fg": [
+       "road"
+      ],
+      "main": [
+       "peaks"
+      ],
+      "depth": "far"
+     }
+    },
+    {
+     "id": "s11",
+     "kind": "360",
+     "media_id": "VID_20250131_133645_00_869",
+     "view_class": "route",
+     "timeline_start_s": 38.1,
+     "duration_s": 2.8667,
+     "ann_key": "VID_20250131_133645_00_869@6.0",
+     "motifs": [
+      "serpentine"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -15,
+       "pitch": 2,
+       "roll": 0,
+       "hfov": 95
+      }
+     ],
+     "look": {
+      "dir": "forward",
+      "fg": [
+       "road",
+       "guardrail"
+      ],
+      "main": [
+       "forest",
+       "peaks"
+      ],
+      "depth": "mid"
+     }
+    },
+    {
+     "id": "s12",
+     "kind": "360",
+     "media_id": "VID_20250201_065554_00_870",
+     "view_class": "landscape",
+     "timeline_start_s": 40.966667,
+     "duration_s": 4.2667,
+     "ann_key": "VID_20250201_065554_00_870@1.0",
+     "motifs": [
+      "golden_meadow"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -58,
+       "pitch": 5,
+       "roll": 0,
+       "hfov": 96
+      },
+      {
+       "t_s": 4.24,
+       "yaw": -50,
+       "pitch": 6,
+       "roll": 0,
+       "hfov": 92,
+       "ease": "smoother"
+      }
+     ],
+     "look": {
+      "dir": "side",
+      "fg": [
+       "railing",
+       "grass"
+      ],
+      "main": [
+       "ridge",
+       "meadow"
+      ],
+      "depth": "mid"
+     }
+    },
+    {
+     "id": "s13",
+     "kind": "360",
+     "media_id": "VID_20250201_071607_00_871",
+     "view_class": "route",
+     "timeline_start_s": 45.233333,
+     "duration_s": 2.8667,
+     "ann_key": "VID_20250201_071607_00_871@0.5",
+     "motifs": [
+      "gorge_road"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -30,
+       "pitch": 0,
+       "roll": 0,
+       "hfov": 95
+      }
+     ],
+     "look": {
+      "dir": "forward",
+      "fg": [
+       "road"
+      ],
+      "main": [
+       "rock",
+       "forest"
+      ],
+      "depth": "mid"
+     }
+    },
+    {
+     "id": "p14",
+     "kind": "photo",
+     "media_id": "20250201_161029",
+     "view_class": "photo",
+     "timeline_start_s": 48.1,
+     "duration_s": 3.3333,
+     "ann_key": "20250201_161029@photo",
+     "motifs": [
+      "lake"
+     ]
+    },
+    {
+     "id": "s15",
+     "kind": "360",
+     "media_id": "VID_20250202_072835_00_873",
+     "view_class": "architecture",
+     "timeline_start_s": 51.433333,
+     "duration_s": 2.3667,
+     "ann_key": "VID_20250202_072835_00_873@3.0",
+     "motifs": [
+      "town"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -45,
+       "pitch": 5,
+       "roll": 0,
+       "hfov": 95
+      }
+     ],
+     "look": {
+      "dir": "side",
+      "fg": [
+       "road"
+      ],
+      "main": [
+       "town",
+       "ridge"
+      ],
+      "depth": "mid"
+     }
+    },
+    {
+     "id": "s16",
+     "kind": "360",
+     "media_id": "VID_20250202_085140_00_874",
+     "view_class": "route",
+     "timeline_start_s": 53.8,
+     "duration_s": 2.8667,
+     "ann_key": "VID_20250202_085140_00_874@3.0",
+     "motifs": [
+      "river"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": 30,
+       "pitch": 0,
+       "roll": 0,
+       "hfov": 95
+      }
+     ],
+     "look": {
+      "dir": "side",
+      "fg": [
+       "trail",
+       "vegetation"
+      ],
+      "main": [
+       "forest",
+       "river"
+      ],
+      "depth": "near"
+     }
+    },
+    {
+     "id": "p17",
+     "kind": "photo",
+     "media_id": "20250202_093723",
+     "view_class": "photo",
+     "timeline_start_s": 56.666667,
+     "duration_s": 4.3,
+     "ann_key": "20250202_093723@photo",
+     "motifs": [
+      "river",
+      "bike"
+     ]
+    }
+   ]
+  },
+  "T02_16x9": {
+   "project": "T02-40s",
+   "timeline": "timeline_v3.json",
+   "aspect": "16:9",
+   "film_s": 40.0,
+   "clips": [
+    {
+     "id": "o01",
+     "kind": "360",
+     "media_id": "VID_20250105_083650_00_541",
+     "view_class": "landscape",
+     "timeline_start_s": 0.0,
+     "duration_s": 5.0,
+     "ann_key": "VID_20250105_083650_00_541@1.0",
+     "motifs": [
+      "braided_river_valley"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -70,
+       "pitch": 2,
+       "roll": 0,
+       "hfov": 100
+      },
+      {
+       "t_s": 4.95,
+       "yaw": -64,
+       "pitch": 2,
+       "roll": 0,
+       "hfov": 98,
+       "ease": "smoother"
+      }
+     ],
+     "look": {
+      "dir": "forward",
+      "fg": [
+       "trail",
+       "grass"
+      ],
+      "main": [
+       "valley",
+       "peaks"
+      ],
+      "depth": "far"
+     }
+    },
+    {
+     "id": "s02",
+     "kind": "360",
+     "media_id": "VID_20250105_083650_00_541",
+     "view_class": "person_rear",
+     "timeline_start_s": 5.0,
+     "duration_s": 3.0,
+     "ann_key": "VID_20250105_083650_00_541@12.5",
+     "motifs": [
+      "hiker_walking_away"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -85,
+       "pitch": 3,
+       "roll": 0,
+       "hfov": 100
+      }
+     ]
+    },
+    {
+     "id": "s03",
+     "kind": "360",
+     "media_id": "VID_20250105_110154_00_549",
+     "view_class": "landscape",
+     "timeline_start_s": 8.0,
+     "duration_s": 6.0,
+     "ann_key": "VID_20250105_110154_00_549@0.5",
+     "motifs": [
+      "high_panorama"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": 46,
+       "pitch": 5,
+       "roll": 0,
+       "hfov": 100
+      },
+      {
+       "t_s": 5.95,
+       "yaw": 62,
+       "pitch": 5,
+       "roll": 0,
+       "hfov": 96,
+       "ease": "smoother"
+      }
+     ],
+     "look": {
+      "dir": "unknown",
+      "fg": [
+       "rock"
+      ],
+      "main": [
+       "peaks",
+       "snow"
+      ],
+      "depth": "far"
+     }
+    },
+    {
+     "id": "s05",
+     "kind": "360",
+     "media_id": "VID_20250105_110253_00_550",
+     "view_class": "person_front",
+     "timeline_start_s": 14.0,
+     "duration_s": 3.0,
+     "ann_key": "VID_20250105_110253_00_550@4.0",
+     "motifs": [
+      "group_ridge"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -140,
+       "pitch": 5,
+       "roll": 0,
+       "hfov": 100
+      }
+     ]
+    },
+    {
+     "id": "s06",
+     "kind": "360",
+     "media_id": "VID_20250105_110623_00_553",
+     "view_class": "person_front",
+     "timeline_start_s": 17.0,
+     "duration_s": 3.0,
+     "ann_key": "VID_20250105_110623_00_553@5.0",
+     "motifs": [
+      "hiker_smile",
+      "tarn"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -120,
+       "pitch": 5,
+       "roll": 0,
+       "hfov": 100
+      }
+     ]
+    },
+    {
+     "id": "s07",
+     "kind": "360",
+     "media_id": "VID_20250105_121501_00_561",
+     "view_class": "landscape",
+     "timeline_start_s": 20.0,
+     "duration_s": 4.5,
+     "ann_key": "VID_20250105_121501_00_561@3.5",
+     "motifs": [
+      "snow_slope"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": 36,
+       "pitch": 0,
+       "roll": 0,
+       "hfov": 100
+      },
+      {
+       "t_s": 4.45,
+       "yaw": 44,
+       "pitch": 1,
+       "roll": 0,
+       "hfov": 98,
+       "ease": "smoother"
+      }
+     ],
+     "look": {
+      "dir": "unknown",
+      "fg": [
+       "snow"
+      ],
+      "main": [
+       "ridge",
+       "peaks"
+      ],
+      "depth": "far"
+     }
+    },
+    {
+     "id": "s08",
+     "kind": "360",
+     "media_id": "VID_20250105_121703_00_562",
+     "view_class": "landscape",
+     "timeline_start_s": 24.5,
+     "duration_s": 4.5,
+     "ann_key": "VID_20250105_121703_00_562@1.0",
+     "motifs": [
+      "green_valley"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -104,
+       "pitch": 1,
+       "roll": 0,
+       "hfov": 100
+      },
+      {
+       "t_s": 4.45,
+       "yaw": -98,
+       "pitch": 1,
+       "roll": 0,
+       "hfov": 97,
+       "ease": "smoother"
+      }
+     ],
+     "look": {
+      "dir": "unknown",
+      "fg": [
+       "snow"
+      ],
+      "main": [
+       "peaks",
+       "valley"
+      ],
+      "depth": "far"
+     }
+    },
+    {
+     "id": "s09",
+     "kind": "360",
+     "media_id": "VID_20250105_122357_00_563",
+     "view_class": "route",
+     "timeline_start_s": 29.0,
+     "duration_s": 2.5,
+     "ann_key": "VID_20250105_122357_00_563@5.0",
+     "motifs": [
+      "group_ridge"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": 78,
+       "pitch": 0,
+       "roll": 0,
+       "hfov": 100
+      }
+     ],
+     "look": {
+      "dir": "unknown",
+      "fg": [
+       "rock",
+       "trail"
+      ],
+      "main": [
+       "group",
+       "ridge"
+      ],
+      "depth": "mid"
+     }
+    },
+    {
+     "id": "s10",
+     "kind": "360",
+     "media_id": "VID_20250105_122808_00_564",
+     "view_class": "person_rear",
+     "timeline_start_s": 31.5,
+     "duration_s": 4.5,
+     "ann_key": "VID_20250105_122808_00_564@16.5",
+     "motifs": [
+      "hiker_walking_away"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": 35,
+       "pitch": 5,
+       "roll": 0,
+       "hfov": 100
+      }
+     ]
+    },
+    {
+     "id": "s11",
+     "kind": "360",
+     "media_id": "VID_20250105_122808_00_564",
+     "view_class": "landscape",
+     "timeline_start_s": 36.0,
+     "duration_s": 4.0,
+     "ann_key": "VID_20250105_122808_00_564@22.5",
+     "motifs": [
+      "valley_peaks_end"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": 150,
+       "pitch": 3,
+       "roll": 0,
+       "hfov": 98
+      },
+      {
+       "t_s": 3.95,
+       "yaw": 156,
+       "pitch": 3,
+       "roll": 0,
+       "hfov": 92,
+       "ease": "smoother"
+      }
+     ],
+     "look": {
+      "dir": "unknown",
+      "fg": [
+       "rock"
+      ],
+      "main": [
+       "peaks",
+       "snow"
+      ],
+      "depth": "far"
+     }
+    }
+   ]
+  },
+  "T02_9x16_v3": {
+   "project": "T02-40s",
+   "timeline": "timeline_9x16_v3.json",
+   "aspect": "9:16",
+   "film_s": 40.0,
+   "clips": [
+    {
+     "id": "o01",
+     "kind": "360",
+     "media_id": "VID_20250105_083650_00_541",
+     "view_class": "landscape",
+     "timeline_start_s": 0.0,
+     "duration_s": 5.0,
+     "ann_key": "VID_20250105_083650_00_541@1.0",
+     "motifs": [
+      "braided_river_valley"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -60,
+       "pitch": 4,
+       "roll": 0,
+       "hfov": 62.0
+      },
+      {
+       "t_s": 4.95,
+       "yaw": -54,
+       "pitch": 4,
+       "roll": 0,
+       "hfov": 60.76,
+       "ease": "smoother"
+      }
+     ],
+     "look": {
+      "dir": "forward",
+      "fg": [
+       "trail",
+       "grass"
+      ],
+      "main": [
+       "valley",
+       "peaks"
+      ],
+      "depth": "far"
+     }
+    },
+    {
+     "id": "s02",
+     "kind": "360",
+     "media_id": "VID_20250105_083650_00_541",
+     "view_class": "person_rear",
+     "timeline_start_s": 5.0,
+     "duration_s": 3.0,
+     "ann_key": "VID_20250105_083650_00_541@12.5",
+     "motifs": [
+      "hiker_walking_away"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -65.89,
+       "pitch": 3,
+       "roll": 0,
+       "hfov": 62.0
+      }
+     ]
+    },
+    {
+     "id": "s03",
+     "kind": "360",
+     "media_id": "VID_20250105_110154_00_549",
+     "view_class": "landscape",
+     "timeline_start_s": 8.0,
+     "duration_s": 6.0,
+     "ann_key": "VID_20250105_110154_00_549@0.5",
+     "motifs": [
+      "high_panorama"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": 46,
+       "pitch": 2.5,
+       "roll": 0,
+       "hfov": 62.0
+      },
+      {
+       "t_s": 5.95,
+       "yaw": 62,
+       "pitch": 2.5,
+       "roll": 0,
+       "hfov": 59.52,
+       "ease": "smoother"
+      }
+     ],
+     "look": {
+      "dir": "unknown",
+      "fg": [
+       "rock"
+      ],
+      "main": [
+       "peaks",
+       "snow"
+      ],
+      "depth": "far"
+     }
+    },
+    {
+     "id": "s05",
+     "kind": "360",
+     "media_id": "VID_20250105_110253_00_550",
+     "view_class": "person_front",
+     "timeline_start_s": 14.0,
+     "duration_s": 3.0,
+     "ann_key": "VID_20250105_110253_00_550@4.0",
+     "motifs": [
+      "group_ridge"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -145.46,
+       "pitch": 1,
+       "roll": 0,
+       "hfov": 65
+      }
+     ]
+    },
+    {
+     "id": "c07",
+     "kind": "360",
+     "media_id": "VID_20250105_110322_00_551",
+     "view_class": "landscape",
+     "timeline_start_s": 17.0,
+     "duration_s": 4.5,
+     "ann_key": "VID_20250105_110322_00_551@2.0",
+     "motifs": [
+      "snow_couloir_peak"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -6,
+       "pitch": 3,
+       "roll": 0,
+       "hfov": 62.0
+      },
+      {
+       "t_s": 4.45,
+       "yaw": 2,
+       "pitch": 4,
+       "roll": 0,
+       "hfov": 60.0,
+       "ease": "smoother"
+      }
+     ],
+     "look": {
+      "dir": "unknown",
+      "fg": [
+       "snow",
+       "rock"
+      ],
+      "main": [
+       "ridge",
+       "peaks"
+      ],
+      "depth": "mid"
+     }
+    },
+    {
+     "id": "s06",
+     "kind": "360",
+     "media_id": "VID_20250105_110623_00_553",
+     "view_class": "person_front",
+     "timeline_start_s": 21.5,
+     "duration_s": 3.0,
+     "ann_key": "VID_20250105_110623_00_553@5.0",
+     "motifs": [
+      "hiker_smile",
+      "tarn"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -142.07,
+       "pitch": 5,
+       "roll": 0,
+       "hfov": 65
+      }
+     ]
+    },
+    {
+     "id": "s08",
+     "kind": "360",
+     "media_id": "VID_20250105_121703_00_562",
+     "view_class": "landscape",
+     "timeline_start_s": 24.5,
+     "duration_s": 4.5,
+     "ann_key": "VID_20250105_121703_00_562@1.0",
+     "motifs": [
+      "green_valley"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -104,
+       "pitch": 0.5,
+       "roll": 0,
+       "hfov": 62.0
+      },
+      {
+       "t_s": 4.45,
+       "yaw": -98,
+       "pitch": 0.5,
+       "roll": 0,
+       "hfov": 60.14,
+       "ease": "smoother"
+      }
+     ],
+     "look": {
+      "dir": "unknown",
+      "fg": [
+       "snow",
+       "rock"
+      ],
+      "main": [
+       "peaks"
+      ],
+      "depth": "far"
+     }
+    },
+    {
+     "id": "s09",
+     "kind": "360",
+     "media_id": "VID_20250105_122357_00_563",
+     "view_class": "route",
+     "timeline_start_s": 29.0,
+     "duration_s": 2.5,
+     "ann_key": "VID_20250105_122357_00_563@5.0",
+     "motifs": [
+      "group_ridge"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": 95,
+       "pitch": 5,
+       "roll": 0,
+       "hfov": 65
+      }
+     ],
+     "look": {
+      "dir": "unknown",
+      "fg": [
+       "rock",
+       "trail"
+      ],
+      "main": [
+       "group",
+       "ridge"
+      ],
+      "depth": "mid"
+     }
+    },
+    {
+     "id": "s10",
+     "kind": "360",
+     "media_id": "VID_20250105_122808_00_564",
+     "view_class": "person_rear",
+     "timeline_start_s": 31.5,
+     "duration_s": 4.5,
+     "ann_key": "VID_20250105_122808_00_564@23.0",
+     "motifs": [
+      "hiker_climbing_to_peak"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": 40,
+       "pitch": 12,
+       "roll": 0,
+       "hfov": 76
+      }
+     ]
+    },
+    {
+     "id": "s11",
+     "kind": "360",
+     "media_id": "VID_20250105_122808_00_564",
+     "view_class": "landscape",
+     "timeline_start_s": 36.0,
+     "duration_s": 4.0,
+     "ann_key": "VID_20250105_122808_00_564@22.5",
+     "motifs": [
+      "valley_peaks_end"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": 150,
+       "pitch": 1.5,
+       "roll": 0,
+       "hfov": 60.76
+      },
+      {
+       "t_s": 3.95,
+       "yaw": 156,
+       "pitch": 1.5,
+       "roll": 0,
+       "hfov": 57.04,
+       "ease": "smoother"
+      }
+     ],
+     "look": {
+      "dir": "unknown",
+      "fg": [
+       "snow",
+       "rock"
+      ],
+      "main": [
+       "peaks",
+       "snow"
+      ],
+      "depth": "far"
+     }
+    }
+   ]
+  },
+  "T03_16x9": {
+   "project": "T03-90s",
+   "timeline": "timeline.json",
+   "aspect": "16:9",
+   "film_s": 90.033,
+   "clips": [
+    {
+     "id": "o01",
+     "kind": "360",
+     "media_id": "VID_20250309_094956_00_887",
+     "view_class": "landscape",
+     "timeline_start_s": 0.0,
+     "duration_s": 4.4,
+     "ann_key": "VID_20250309_094956_00_887@58.5",
+     "motifs": [
+      "bridge",
+      "tunnel"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": 6,
+       "pitch": 2,
+       "roll": 0,
+       "hfov": 100
+      },
+      {
+       "t_s": 4.34,
+       "yaw": 12,
+       "pitch": 2,
+       "roll": 0,
+       "hfov": 96,
+       "ease": "smoother"
+      }
+     ],
+     "look": {
+      "dir": "forward",
+      "fg": [
+       "road",
+       "railing"
+      ],
+      "main": [
+       "tunnel",
+       "peaks"
+      ],
+      "depth": "far"
+     }
+    },
+    {
+     "id": "m02",
+     "kind": "flat",
+     "media_id": "trailmetrics-story-3d-10000000001",
+     "view_class": "map",
+     "timeline_start_s": 4.4,
+     "duration_s": 2.9333,
+     "ann_key": "trailmetrics-story-3d-10000000001@0.0",
+     "motifs": []
+    },
+    {
+     "id": "s03",
+     "kind": "360",
+     "media_id": "VID_20250309_092551_00_883",
+     "view_class": "route",
+     "timeline_start_s": 7.333333,
+     "duration_s": 6.5667,
+     "ann_key": "VID_20250309_092551_00_883@1.0",
+     "motifs": [
+      "cycle_path"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -32,
+       "pitch": 1,
+       "roll": 0,
+       "hfov": 100
+      },
+      {
+       "t_s": 6.54,
+       "yaw": -26,
+       "pitch": 1,
+       "roll": 0,
+       "hfov": 98,
+       "ease": "smoother"
+      }
+     ],
+     "look": {
+      "dir": "forward",
+      "fg": [
+       "road",
+       "railing"
+      ],
+      "main": [
+       "forest",
+       "peaks"
+      ],
+      "depth": "mid"
+     }
+    },
+    {
+     "id": "s04",
+     "kind": "360",
+     "media_id": "VID_20250309_094800_00_886",
+     "view_class": "person_front",
+     "timeline_start_s": 13.9,
+     "duration_s": 2.9333,
+     "ann_key": "VID_20250309_094800_00_886@67.0",
+     "motifs": [
+      "rider_wave"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": 150,
+       "pitch": 40,
+       "roll": 0,
+       "hfov": 120
+      }
+     ]
+    },
+    {
+     "id": "s05",
+     "kind": "360",
+     "media_id": "VID_20250309_094956_00_887",
+     "view_class": "landscape",
+     "timeline_start_s": 16.833333,
+     "duration_s": 5.8667,
+     "ann_key": "VID_20250309_094956_00_887@11.0",
+     "motifs": [
+      "bridge",
+      "river"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": 15,
+       "pitch": 1,
+       "roll": 0,
+       "hfov": 100
+      }
+     ],
+     "look": {
+      "dir": "forward",
+      "fg": [
+       "road",
+       "railing"
+      ],
+      "main": [
+       "gorge",
+       "tunnel"
+      ],
+      "depth": "far"
+     }
+    },
+    {
+     "id": "p07",
+     "kind": "photo",
+     "media_id": "20250309_095834",
+     "view_class": "photo",
+     "timeline_start_s": 22.7,
+     "duration_s": 5.1,
+     "ann_key": "20250309_095834@photo",
+     "motifs": [
+      "gorge_peak"
+     ]
+    },
+    {
+     "id": "s08",
+     "kind": "360",
+     "media_id": "VID_20250309_102134_00_889",
+     "view_class": "landscape",
+     "timeline_start_s": 27.8,
+     "duration_s": 6.6,
+     "ann_key": "VID_20250309_102134_00_889@56.0",
+     "motifs": [
+      "tunnel",
+      "gallery",
+      "valley_view"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": 178,
+       "pitch": 2,
+       "roll": 0,
+       "hfov": 100
+      },
+      {
+       "t_s": 6.54,
+       "yaw": -176,
+       "pitch": 2,
+       "roll": 0,
+       "hfov": 96,
+       "ease": "smoother"
+      }
+     ],
+     "look": {
+      "dir": "forward",
+      "fg": [
+       "road",
+       "wall"
+      ],
+      "main": [
+       "tunnel"
+      ],
+      "depth": "mid"
+     }
+    },
+    {
+     "id": "s09",
+     "kind": "360",
+     "media_id": "VID_20250309_102134_00_889",
+     "view_class": "landscape",
+     "timeline_start_s": 34.4,
+     "duration_s": 7.3333,
+     "ann_key": "VID_20250309_102134_00_889@77.5",
+     "motifs": [
+      "mountain_road"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -142,
+       "pitch": 2,
+       "roll": 0,
+       "hfov": 100
+      },
+      {
+       "t_s": 7.27,
+       "yaw": -139,
+       "pitch": 3,
+       "roll": 0,
+       "hfov": 96,
+       "ease": "smoother"
+      }
+     ],
+     "look": {
+      "dir": "forward",
+      "fg": [
+       "road",
+       "guardrail"
+      ],
+      "main": [
+       "peaks"
+      ],
+      "depth": "far"
+     }
+    },
+    {
+     "id": "s11",
+     "kind": "360",
+     "media_id": "VID_20250309_105455_00_890",
+     "view_class": "person_front",
+     "timeline_start_s": 41.733333,
+     "duration_s": 4.3667,
+     "ann_key": "VID_20250309_105455_00_890@4.5",
+     "motifs": [
+      "rider_view"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": 168,
+       "pitch": 30,
+       "roll": 0,
+       "hfov": 120
+      }
+     ]
+    },
+    {
+     "id": "s12",
+     "kind": "360",
+     "media_id": "VID_20250309_105455_00_890",
+     "view_class": "route",
+     "timeline_start_s": 46.1,
+     "duration_s": 4.4,
+     "ann_key": "VID_20250309_105455_00_890@9.5",
+     "motifs": [
+      "jagged_peaks"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": 8,
+       "pitch": 3,
+       "roll": 0,
+       "hfov": 100
+      },
+      {
+       "t_s": 4.34,
+       "yaw": 12,
+       "pitch": 3,
+       "roll": 0,
+       "hfov": 96,
+       "ease": "smoother"
+      }
+     ],
+     "look": {
+      "dir": "forward",
+      "fg": [
+       "road",
+       "guardrail"
+      ],
+      "main": [
+       "peaks",
+       "village"
+      ],
+      "depth": "far"
+     }
+    },
+    {
+     "id": "s13",
+     "kind": "360",
+     "media_id": "VID_20250309_105950_00_891",
+     "view_class": "landscape",
+     "timeline_start_s": 50.5,
+     "duration_s": 6.6,
+     "ann_key": "VID_20250309_105950_00_891@14.0",
+     "motifs": [
+      "valley_view"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": 10,
+       "pitch": 6,
+       "roll": 0,
+       "hfov": 100
+      },
+      {
+       "t_s": 6.54,
+       "yaw": 18,
+       "pitch": 6,
+       "roll": 0,
+       "hfov": 96,
+       "ease": "smoother"
+      }
+     ],
+     "look": {
+      "dir": "forward",
+      "fg": [
+       "road",
+       "guardrail"
+      ],
+      "main": [
+       "forest"
+      ],
+      "depth": "mid"
+     }
+    },
+    {
+     "id": "s16",
+     "kind": "360",
+     "media_id": "VID_20250309_111444_00_893",
+     "view_class": "landscape",
+     "timeline_start_s": 57.1,
+     "duration_s": 2.9333,
+     "ann_key": "VID_20250309_111444_00_893@28.0",
+     "motifs": [
+      "mountain_road"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -75,
+       "pitch": 4,
+       "roll": 0,
+       "hfov": 100
+      }
+     ],
+     "look": {
+      "dir": "forward",
+      "fg": [
+       "road",
+       "wall"
+      ],
+      "main": [
+       "peaks"
+      ],
+      "depth": "far"
+     }
+    },
+    {
+     "id": "s17",
+     "kind": "360",
+     "media_id": "VID_20250309_112341_00_894",
+     "view_class": "route",
+     "timeline_start_s": 60.033333,
+     "duration_s": 3.6333,
+     "ann_key": "VID_20250309_112341_00_894@8.5",
+     "motifs": [
+      "tunnel"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -82,
+       "pitch": 7,
+       "roll": 0,
+       "hfov": 100
+      }
+     ],
+     "look": {
+      "dir": "forward",
+      "fg": [
+       "road",
+       "wall"
+      ],
+      "main": [
+       "tunnel",
+       "rock"
+      ],
+      "depth": "mid"
+     }
+    },
+    {
+     "id": "s18",
+     "kind": "360",
+     "media_id": "VID_20250309_121347_00_895",
+     "view_class": "route",
+     "timeline_start_s": 63.666667,
+     "duration_s": 6.6,
+     "ann_key": "VID_20250309_121347_00_895@22.0",
+     "motifs": [
+      "beech_forest"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -36,
+       "pitch": 3,
+       "roll": 0,
+       "hfov": 100
+      }
+     ],
+     "look": {
+      "dir": "forward",
+      "fg": [
+       "gravel"
+      ],
+      "main": [
+       "forest"
+      ],
+      "depth": "mid"
+     }
+    },
+    {
+     "id": "s19",
+     "kind": "360",
+     "media_id": "VID_20250309_122302_00_896",
+     "view_class": "landscape",
+     "timeline_start_s": 70.266667,
+     "duration_s": 8.0667,
+     "ann_key": "VID_20250309_122302_00_896@14.5",
+     "motifs": [
+      "massif_wall"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": 98,
+       "pitch": 4,
+       "roll": 0,
+       "hfov": 100
+      },
+      {
+       "t_s": 8.0,
+       "yaw": 104,
+       "pitch": 4,
+       "roll": 0,
+       "hfov": 92,
+       "ease": "smoother"
+      }
+     ],
+     "look": {
+      "dir": "forward",
+      "fg": [
+       "gravel"
+      ],
+      "main": [
+       "peaks",
+       "ridge"
+      ],
+      "depth": "far"
+     }
+    },
+    {
+     "id": "s20",
+     "kind": "360",
+     "media_id": "VID_20250309_122302_00_896",
+     "view_class": "person_front",
+     "timeline_start_s": 78.333333,
+     "duration_s": 2.9,
+     "ann_key": "VID_20250309_122302_00_896@22.0",
+     "motifs": [
+      "rider_saddle"
+     ],
+     "camera_keyframes": [
+      {
+       "t_s": 0,
+       "yaw": -94,
+       "pitch": 38,
+       "roll": 0,
+       "hfov": 120
+      }
+     ]
+    },
+    {
+     "id": "p21",
+     "kind": "photo",
+     "media_id": "20250309_111734",
+     "view_class": "photo",
+     "timeline_start_s": 81.233333,
+     "duration_s": 5.1333,
+     "ann_key": "20250309_111734@photo",
+     "motifs": [
+      "bike",
+      "massif_wall"
+     ]
+    },
+    {
+     "id": "m22",
+     "kind": "flat",
+     "media_id": "trailmetrics-story-3d-10000000001",
+     "view_class": "map",
+     "timeline_start_s": 86.366667,
+     "duration_s": 3.6667,
+     "ann_key": "trailmetrics-story-3d-10000000001@16.5",
+     "motifs": []
+    }
+   ]
+  }
+ }
+}

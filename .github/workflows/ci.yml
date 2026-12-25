@@ -1,0 +1,107 @@
+# Public CI of Outdoor AI Studio: runs on every pull request and before every release.
+# Uses only the repository content - no private reference data, no secrets, no media.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main, develop, "release/**"]
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: Tests (${{ matrix.os }}, ${{ matrix.lang }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+        lang: [en, cs]
+    env:
+      PYTHONIOENCODING: utf-8
+      OAS_TESTS_PUBLIC: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: FFmpeg and fonts (Linux)
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg fonts-dejavu-core
+      - name: FFmpeg (Windows)
+        if: runner.os == 'Windows'
+        run: choco install ffmpeg -y --no-progress
+      - name: Test suite (skipped tests are listed with their reason, never counted as passed)
+        run: python tools/run_tests.py --public --lang ${{ matrix.lang }} --json test-results-${{ matrix.lang }}.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: test-results-${{ matrix.os }}-${{ matrix.lang }}
+          path: test-results-${{ matrix.lang }}.json
+
+  checks:
+    name: Translations, documentation, public scope, secrets
+    runs-on: ubuntu-latest
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: CLI message catalogs (check_i18n)
+        run: python tools/check_i18n.py
+      - name: Controlled Czech translations (check_translations)
+        run: python tools/check_translations.py
+      - name: Documentation (check_docs)
+        run: python tools/check_docs.py
+      - name: Public scope and private content (check_public; exit 2 = clean, private terms not available here)
+        shell: bash
+        run: |
+          set +e
+          python tools/check_public.py
+          rc=$?
+          if [ "$rc" -ne 0 ] && [ "$rc" -ne 2 ]; then exit "$rc"; fi
+      - name: Secret scan of the whole tree
+        run: |
+          python - <<'PY'
+          import sys
+          from pathlib import Path
+          sys.path.insert(0, "tools")
+          import export_public
+          files = [p.as_posix() for p in Path(".").rglob("*") if p.is_file() and ".git" not in p.parts]
+          found = export_public.secret_scan(Path("."), files)
+          for f, hits in found.items():
+              print(f, hits)
+          sys.exit(1 if found else 0)
+          PY
+
+  distribution:
+    name: Distribution ZIP integrity
+    runs-on: ubuntu-latest
+    needs: [tests, checks]
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Build the export twice (tests already ran above) and compare
+        shell: bash
+        run: |
+          python tools/export_public.py build --out dist1 --allow-dev --skip-tests
+          python tools/export_public.py build --out dist2 --allow-dev --skip-tests
+          python tools/export_public.py verify dist1/*.zip --manifest dist1/MANIFEST.json
+          cmp dist1/*.zip dist2/*.zip && echo "reproducible: identical ZIP"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: distribution
+          path: |
+            dist1/*.zip
+            dist1/*.zip.sha256
+            dist1/MANIFEST.json

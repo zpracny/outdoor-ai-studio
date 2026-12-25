@@ -1,0 +1,21 @@
+{
+ "schema_version": "0.2",
+ "_about": "aspect-ratio-director: výstupní formáty a přirozené zorné pole (hfov = vodorovné FOV výřezu ve stupních) pro každou třídu záběru. Vertikální film se PŘERÁMOVÁVÁ z 360° zdroje / volí jiný výřez fotky, ne mechanicky ořezává 16:9.",
+ "aspects": {
+  "16:9": {"max_size": [1920, 1080], "pace": 1.0,
+   "hfov": {"landscape": [70, 105], "route": [80, 110], "person_front": [90, 120], "person_side": [80, 110], "person_rear": [80, 110],
+            "group": [85, 115], "detail": [45, 80], "event": [70, 110], "architecture": [65, 100], "unknown": [60, 110]},
+   "photo_cover_max_loss": 0.4},
+  "9:16": {"max_size": [1080, 1920], "pace": 0.9,
+   "_rationale": "Na výšku: menší hfov (vfov je pak 2-3x větší), hlavní motiv do středu, horizont mimo střed. 'pace' 0.9 = kratší záběry pro vertikální sociální formát (heuristika, neověřeno uživatelem).",
+   "hfov": {"landscape": [50, 75], "route": [55, 80], "person_front": [65, 95], "person_side": [60, 85], "person_rear": [60, 85],
+            "group": [65, 95], "detail": [35, 60], "event": [55, 85], "architecture": [45, 75], "unknown": [45, 85]},
+   "photo_cover_max_loss": 0.7},
+  "1:1": {"max_size": [1080, 1080], "pace": 0.95,
+   "hfov": {"landscape": [60, 95], "route": [65, 100], "person_front": [80, 110], "person_side": [70, 100], "person_rear": [70, 100],
+            "group": [75, 105], "detail": [40, 70], "event": [60, 100], "architecture": [55, 90], "unknown": [50, 100]},
+   "photo_cover_max_loss": 0.5}
+ },
+ "adapt_hfov_factor": {"_rationale": "Převod hfov z 16:9 na jiný poměr tak, aby úhlová výška obrazu rostla jen mírně (vertikální obraz nemá být 'rybí oko').",
+   "9:16": 0.62, "1:1": 0.85, "16:9": 1.0}
+}

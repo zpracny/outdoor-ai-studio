@@ -1,0 +1,79 @@
+{
+ "schema": "oas-share-scope/1",
+ "_comment": "Outdoor AI Studio media egress policy (public defaults). Filled in by tools/media_guard/install_guard.py; edit only to widen or narrow what YOU approve. Original videos, audio files and audio tracks of films are never sent.",
+ "provider": "Anthropic (Claude Code)",
+ "agent": "claude-code",
+ "allowed": "contact sheets and single frames produced by the toolkit inside the approved folders",
+ "audio_allowed": false,
+ "originals_allowed": false,
+ "allowed_image_ext": [
+  ".jpg",
+  ".jpeg",
+  ".png",
+  ".webp"
+ ],
+ "other_image_ext": [
+  ".gif",
+  ".bmp",
+  ".tif",
+  ".tiff",
+  ".heic",
+  ".dng"
+ ],
+ "allowed_image_dirs": [
+  "{projects_dir}/*/analysis",
+  "{projects_dir}/*/qa",
+  "{projects_dir}/*/compare",
+  "{projects_dir}/*/fieldtest"
+ ],
+ "approved_sha256": [],
+ "max_image_bytes": 8000000,
+ "audio_ext": [
+  ".mp3",
+  ".wav",
+  ".m4a",
+  ".aac",
+  ".flac",
+  ".ogg",
+  ".opus",
+  ".wma"
+ ],
+ "forbidden_media_ext": [
+  ".mp4",
+  ".mov",
+  ".insv",
+  ".insp",
+  ".lrv",
+  ".mkv",
+  ".m4v",
+  ".avi",
+  ".mts",
+  ".webm",
+  ".mp3",
+  ".wav",
+  ".m4a",
+  ".aac",
+  ".flac",
+  ".ogg",
+  ".opus",
+  ".wma"
+ ],
+ "forbidden_read_ext": [
+  ".pdf",
+  ".ipynb",
+  ".zip",
+  ".7z"
+ ],
+ "forbidden_roots": [],
+ "protected_paths": [
+  "{workspace}/.claude/settings.json",
+  "{workspace}/.claude/settings.local.json"
+ ],
+ "encoder_pattern": "(tobase64string|frombase64|\\bbase64\\b|b64encode|b64decode|certutil|\\bxxd\\b|\\bod\\s+-|format-hex|hexlify|binascii|readallbytes|\\bbtoa\\b|openssl\\s+(enc|base64))",
+ "redact_base64_min": 400,
+ "redact_hex_min": 400,
+ "allowed_mcp": [],
+ "allow_web": true,
+ "max_url_chars": 2000,
+ "audit_log": "{policy_dir}/media_audit.jsonl"
+}

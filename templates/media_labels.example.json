@@ -1,0 +1,8 @@
+{
+  "_note": "Vzor <projekt>/media_labels.json (volitelné). match = id média nebo glob na cestu; kind jen z: video_360, video_flat, map_animation, photo, photo_360, graphic, audio_music, audio_field, unknown. Po úpravě spusť classify <projekt> --force.",
+  "labels": [
+    {"match": "trailmetrics-*", "kind": "map_animation", "note": "mapová animace z TrailMetrics"},
+    {"match": "VID_20250101_100000_00_001", "exclude": true, "note": "duplicitní záznam – vyřazeno uživatelem"},
+    {"match": "*/den2/*", "activity": "hiking"}
+  ]
+}

@@ -1,0 +1,13 @@
+Outdoor AI Studio
+Copyright 2026 Zdeněk Pracný
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The licence covers only the files of the public distribution (source code, skills, templates, tests and
+documentation). It does not cover and does not grant any rights to: personal user profiles, private knowledge,
+private reports, source media, demonstration films, music, map animations or map data (including exports from
+TrailMetrics), fonts, or third-party software such as FFmpeg and Python, which are not distributed with this
+product. See THIRD_PARTY_NOTICES.md.
+
+Insta360, Claude, Claude Code, Codex, TrailMetrics and FFmpeg are trademarks of their respective owners. Outdoor
+AI Studio is an independent project and is not affiliated with or endorsed by them.
