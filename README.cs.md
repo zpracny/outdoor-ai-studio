@@ -119,7 +119,8 @@ a lze ho bezpečně spustit znovu; `python tools/uninstall.py --workspace <praco
 přidal. Úplný návod: [INSTALL.md](INSTALL.md).
 
 ## První film
-1. Nainstaluj nástroj (výše) a spusť `python run_studio.py doctor`. Musí skončit `RESULT: OK`.
+1. Nainstaluj nástroj (výše) a spusť `python run_studio.py doctor`. Musí skončit
+   `RESULT: OK` (česky `VÝSLEDEK: OK`).
 2. Média jednoho výletu dej do jedné složky. Může jít o 360° MP4 exportované z Insta360 Studia, videa a fotky z
    telefonu a volitelně hotové mapové animace a hudbu, ke které máš práva. Složka se jen čte.
 3. Otevři novou relaci Claude Code v pracovní složce a ověř, že nabízí skill `outdoor-video-director`.
